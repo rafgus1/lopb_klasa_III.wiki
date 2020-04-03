@@ -1,5 +1,5 @@
 
-[Pliki do zadania szyfr](https://github.com/rafgus1/Matura2020/blob/master/Archiwum.zip)
+[Pliki do zadania szyfr](https://github.com/rafgus1/lopb_klasa_III/blob/master/Archiwum.zip)
 
 Rozważamy szyfrowanie przestawieniowe, w którym kluczem jest n-elementowa tablica zawierająca różne liczby całkowite z przedziału [1, n]. Na przykład kluczem 5-elementowym może być tablica [3, 2, 5, 4, 1]. 
 
@@ -14,7 +14,7 @@ Jeśli napis A ma więcej niż n liter, to po n-tym kroku powyższego algorytmu 
 **Przykład** 
 
 Poniższa tabelka ilustruje szyfrowanie słowa „INFORMATYKA” kluczem P równym [3, 2, 5, 4, 1]: 
-![Tabela do zadania szyfr](https://github.com/rafgus1/Matura2020/blob/master/tabela_szyfr.png)
+![Tabela do zadania szyfr](https://github.com/rafgus1/lopb_klasa_III/blob/master/tabela_szyfr.png)
 Napis „KAAYTRNFOIM” jest zatem szyfrem napisu „informatyka” z kluczem [3, 2, 5, 4, 1]. Napisz program(-y), który da odpowiedzi do poniższych zadań. 
 
 **Zadanie 1.**
@@ -36,4 +36,4 @@ Podaj napis A. Wynik zapisz w pliku wyniki_szyfr3.txt.
 Rozwiązania do poszczególnych zadań zamieść w Onenote w notatce 03_04_2020 Szyfr jak już będzie dostępna.
 
 
-[Treść do zadania w formacie PDF](https://github.com/rafgus1/Matura2020/blob/master/Tresc_zadania_szyfr.pdf)
+[Treść do zadania w formacie PDF](https://github.com/rafgus1/lopb_klasa_III/blob/master/Tresc_zadania_szyfr.pdf)
